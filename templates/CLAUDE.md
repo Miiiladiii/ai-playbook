@@ -1,0 +1,4 @@
+# CLAUDE.md
+
+@PLAYBOOK/CORE.md
+@AGENTS.md
